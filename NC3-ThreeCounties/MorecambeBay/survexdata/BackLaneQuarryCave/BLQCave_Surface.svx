@@ -1,0 +1,37 @@
+*BEGIN BLQCave_Surface
+
+*cs OSGB:SD
+*cs out OSGB:SD
+*declination auto 50443  69633  32.28 
+
+*EQUATE 1.4 2.0
+*EQUATE 1.0 BenchMark 
+
+*FIX BenchMark 50443 69633 32.28
+*ENTRANCE Culvert
+*EQUATE 2.0 Culvert
+
+;Si pda, Di distoX
+;calibrated error <0.5
+*DATE 2019.06.18
+
+
+*BEGIN 1
+*FLAGS SURFACE
+0	1	 2.36	 84.00	-12.56		;0 = Benchmark rivet at the end of the culvet LHS top of 
+1	2	 9.44	121.16	  0.53
+2	3	 9.17	114.25	  1.94
+3	4	14.42	105.20	  0.02
+4	5	 1.88	224.77	 16.14
+5	6	12.22	169.98	  6.57
+6	7	 8.94	168.33	  3.99
+7	8	17.64	186.05	  1.20
+8	9	10.06	183.35	 -3.66
+*FLAGS NOT SURFACE
+*END 1
+
+*BEGIN 2
+0	1	53	 97.14	  0.58
+*END 2
+
+*END BLQCave_Surface

@@ -1,0 +1,11 @@
+*BEGIN BLQCave
+*cs OSGB:SD
+*cs out OSGB:SD
+*declination auto 50430  69630  32.28 
+
+*INCLUDE BLQCave_Surface
+*INCLUDE BLQCave_reconstruction
+
+*EQUATE BLQCave_Surface.1.9 BLQCave_reconstruction.path4139.Entrance
+
+*END BLQCave
