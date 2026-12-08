@@ -1,0 +1,34 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -787.40 -866.14 3385.83 2440.94
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "KT3.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap KT3-ee -projection extended
+copyright 2026 "Open" #"CC BY-NC-SA 4.0"
+
+point 0.0 0.0 station -name 1
+
+point 442.92877 289.47662 station -name 2
+
+point 541.9512 226.55428 station -name 3
+
+point 856.20026 571.9096 station -name 4
+
+point 1151.9255 765.1811 station -name 5
+
+point 1438.4598 987.17316 station -name 6
+
+point 1679.8153 1239.7373 station -name 7
+
+point 1944.9402 1289.8331 station -name 8
+
+point 1971.9948 1151.5092 station -name 9
+
+point 2161.6228 1177.0356 station -name 10
+
+point 2180.7788 1298.8987 station -name 11
+
+point 2435.0625 1303.7812 station -name 12
+
+endscrap

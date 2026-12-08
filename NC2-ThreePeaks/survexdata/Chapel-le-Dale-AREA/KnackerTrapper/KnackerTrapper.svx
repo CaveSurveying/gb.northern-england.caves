@@ -1,0 +1,20 @@
+
+; Area: Chaple Le Dale
+; Cave:	Knacker Trapper
+
+
+*begin KnackerTrapper 
+
+
+
+*include KT1.svx ;Downstream University Challenge to Veg Aven
+*include KT3.svx ;Ramp
+*include KT4.svx ;Main rift below Veg Aven
+
+
+*equate KT1.5 KT3.1
+*equate KT1.21 KT4.31
+
+
+*end KnackerTrapper
+

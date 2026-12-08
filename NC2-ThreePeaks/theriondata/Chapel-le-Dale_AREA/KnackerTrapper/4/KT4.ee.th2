@@ -1,0 +1,72 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -1811.02 -866.14 6692.91 3228.35
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "KT4.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap KT4-ee -projection extended
+copyright 2026 "Open" #"CC BY-NC-SA 4.0"
+
+point 0.0 0.0 station -name 1
+
+point 153.54329 0.08932788 station -name 2
+
+point 558.3622 161.18634 station -name 3
+
+point 759.40424 175.83235 station -name 4
+
+point 987.81714 202.12598 station -name 5
+
+point 1205.5575 208.96873 station -name 6
+
+point 1421.2864 347.1101 station -name 7
+
+point 1740.5304 368.31427 station -name 8
+
+point 1730.5013 598.0167 station -name 9
+
+point 1491.8441 671.1334 station -name 10
+
+point 1721.1595 806.2106 station -name 11
+
+point 1748.7328 963.657 station -name 12
+
+point 1881.2646 965.58466 station -name 13
+
+point 1952.1116 967.23364 station -name 14
+
+point 2195.463 989.3804 station -name 15
+
+point 2298.4583 995.01843 station -name 16
+
+point 2493.3289 1068.1362 station -name 17
+
+point 2674.973 1147.9984 station -name 18
+
+point 2850.2495 1233.4866 station -name 19
+
+point 3112.865 1310.7784 station -name 20
+
+point 3302.0044 1342.9954 station -name 21
+
+point 3409.6924 1406.8512 station -name 22
+
+point 3535.022 1460.2225 station -name 23
+
+point 3682.103 1501.4728 station -name 24
+
+point 3926.892 1567.5221 station -name 25
+
+point 4145.424 1894.3722 station -name 26
+
+point 4325.7773 2060.022 station -name 27
+
+point 4512.2505 2305.9885 station -name 28
+
+point 4798.9165 2326.537 station -name 29
+
+point 4904.166 2326.537 station -name 30
+
+point 5095.368 2278.6287 station -name 31
+
+endscrap

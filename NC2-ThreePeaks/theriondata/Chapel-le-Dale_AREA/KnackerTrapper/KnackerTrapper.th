@@ -1,0 +1,31 @@
+encoding  utf-8
+survey "KnackerTrapper" -title "Knacker Trapper"
+
+###Inputs, add surveys here###
+input 1/KT1 
+input 3/KT3 
+input 4/KT4
+
+
+
+###Joins, connecting scraps on the surveys###
+
+
+
+###Equates, connecting points on surveys###
+equate 21@KT1 31@KT4
+equate 5@KT1 1@KT3
+
+
+
+###Map, to create overall map. Input individual survey maps to create the whole###
+map plan -projection plan
+  plan@KT3 [-30 0 m] none
+  break
+  plan@KT1
+  plan@KT4
+  
+endmap
+
+endsurvey
+
