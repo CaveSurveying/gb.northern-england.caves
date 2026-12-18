@@ -10,10 +10,14 @@
 *include KT1.svx ;Downstream University Challenge to Veg Aven
 *include KT3.svx ;Ramp
 *include KT4.svx ;Main rift below Veg Aven
+*include KT5.svx ;downstream oxbow
+*include KT6.svx ;High level choked passage
 
 
 *equate KT1.5 KT3.1
 *equate KT1.21 KT4.31
+*equate KT6.35 KT4.27
+*equate KT5.1 KT4.9
 
 
 *end KnackerTrapper

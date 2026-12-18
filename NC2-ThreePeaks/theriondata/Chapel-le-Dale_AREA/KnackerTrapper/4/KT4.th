@@ -5,6 +5,7 @@ survey KT4
 ###Maps, a collection of scraps that make up the final map###
 map plan -projection plan 
   S1
+  S3
   break
   S2
 endmap

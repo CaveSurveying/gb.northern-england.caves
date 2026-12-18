@@ -1,0 +1,34 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -866.14 -1417.32 2677.17 1259.84
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "KT6.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap KT6-ee -projection extended
+copyright 2026 "Open" #"CC BY-NC-SA 4.0"
+
+point 0.0 0.0 station -name 1
+
+point 117.87718 -7.4162025 station -name 2
+
+point 269.20224 -13.405869 station -name 3
+
+point 641.2624 8.481368 station -name 4
+
+point 832.0235 -20.255026 station -name 5
+
+point 1112.8132 -116.57341 station -name 29
+
+point 1205.7577 -279.3023 station -name 30
+
+point 1450.4915 -400.7892 station -name 31
+
+point 1505.2986 -475.49112 station -name 32
+
+point 1636.3954 -465.2503 station -name 33
+
+point 1712.7064 -476.7005 station -name 34
+
+point 1541.0751 22.026573 station -name 35
+
+endscrap

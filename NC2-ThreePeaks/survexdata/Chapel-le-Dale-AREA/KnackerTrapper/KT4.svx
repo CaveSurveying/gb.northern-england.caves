@@ -7,7 +7,7 @@
 *team  "Chris Curry" Instruments
 *instrument insts "Preston DiscoX"
 
-*export 31
+*export 31 9 27
 
 
 *data normal from to length bearing gradient ignoreall
