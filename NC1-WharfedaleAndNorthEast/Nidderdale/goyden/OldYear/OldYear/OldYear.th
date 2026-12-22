@@ -30,6 +30,7 @@ copyright 2019 "GNU GPL"
 
   explo-date 2019.06.22
 
+flags duplicate  #duplicate - already counted in the digitised version
 data normal from to tape compass clino ignoreall
   extend right
 1.1  -  0.0  0.0  0.0  

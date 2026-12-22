@@ -13,7 +13,6 @@ survey LofthousePot
 
 centreline
 cs OSGB:SE
-declination 1.6 degrees
 
 copyright 2017 "GNU GPL"
 

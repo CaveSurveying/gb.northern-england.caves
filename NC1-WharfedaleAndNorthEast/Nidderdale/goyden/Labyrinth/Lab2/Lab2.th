@@ -351,7 +351,9 @@ data normal from to tape compass clino ignoreall
 #8.0  8.1  2.674  252.66  -39.59  
 #8.0  8.1  2.676  252.83  -39.66  
 #8.0  8.1  2.671  252.67  -39.69  middle of back wall bottom rim
+flags duplicate  #duplicate - already counted in the digitised version
 8.0  8.1  2.674  252.75  -39.65  Calculated leg from 3 above
+flags not duplicate
 8.1  -  0.642  37.62  3.71  
 8.1  -  0.738  98.96  9.34  
 8.1  -  1.239  134.45  -7.1  
@@ -363,7 +365,9 @@ data normal from to tape compass clino ignoreall
 #8.1  8.2  6.983  345.92  4.08  med block in mid passage at junction
 #8.1  8.2  6.982  346.24  4.09  
 #8.1  8.2  6.983  346.27  4.09  
+flags duplicate  #duplicate - already counted in the digitised version
 8.1  8.2  6.983  346.08  4.09  Calculated leg from 3 above
+flags not duplicate
 8.2  -  1.617  245.49  0.07  
 8.2  -  0.674  62.5  17.29  
 8.2  -  0.741  309.42  71.87  

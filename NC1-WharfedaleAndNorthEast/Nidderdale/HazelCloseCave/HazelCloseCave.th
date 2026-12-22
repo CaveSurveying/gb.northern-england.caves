@@ -18,7 +18,6 @@ survey HazelCloseCave -title "Hazel Close Cave<br><it>Howstean Gorge"
   centerline
  
 cs OSGB:SE
-declination -1.4 degrees  
 station 18 "Hazel Close Cave" entrance
 fix 18 09006 73623 222                ##approx from Google Maps
 

@@ -1,0 +1,36 @@
+encoding  utf-8
+survey clayIndex -title "Clay Aven,<br><it>Goyden Pot"
+
+
+input Clayman/clay_aven.th
+input clayChamber/clay_chamber.th
+
+
+
+map m1p -title "Clay Aven"
+  m1p@clay_chamber
+  break
+  ClaymanPlan@clay_aven
+ 
+endmap
+
+map ClaymanPlanE -title "Clay Aven"
+  m1s@clay_chamber
+  break
+  ClaymanPlanE@clay_aven
+ 
+endmap
+
+
+revise clay_chamber-chambers@clay_chamber -flip horizontal
+
+join clay_chamber-chambers@clay_chamber clay_aven-clayAvens@clay_aven
+
+centreline
+
+
+equate 2@clay_aven E@clay_chamber
+
+endcentreline
+endsurvey
+

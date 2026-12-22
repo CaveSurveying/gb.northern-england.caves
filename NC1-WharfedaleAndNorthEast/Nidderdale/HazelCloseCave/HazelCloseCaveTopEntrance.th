@@ -17,7 +17,6 @@ survey HazelCloseCaveTopEntrance -title "Hazel Close Cave<br>Top Entrance"
   centerline
   
   cs OSGB:SE
-declination -1.4 degrees  
 station 3 "Hazel Close Cave" entrance
 fix 3 08893 73664 213                  ##approx from Google Maps
   

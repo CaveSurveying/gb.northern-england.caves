@@ -1,0 +1,167 @@
+UPDATES
+-------
+Log of changes made to the Nidderdale survey repository.  Outstanding work is in TODO.txt
+Add new entries to the top of the dated list, as: YYYY-MM-DD - what changed (who, if known)
+
+The CHANGES notes moved from TODO.txt had almost no dates, so entries up to 2026-10-20 were dated
+in December 2026 from the repository itself.  How each date was found is shown as:
+	[svn]  = commit date of the related files, taken from the last commit to touch them.  The work may be slightly earlier
+	[file] = date written in the survey file or note itself
+
+
+DATED LIST
+----------
+2026-12-22 - Flagged the resurveyed OldYear, OldYearSump and Carbide Tin Passage (Lab2 8.0 to 8.2) as duplicates, as the digitised versions are drawn.  Total length goes from 8919m to 8883m
+2026-12-22 - Removed the wrong manual declinations from Surface1, TTMain, TTLower, LofthousePot, HazelCloseCave and HazelCloseCaveTopEntrance, so Therion works them out from the survey dates
+2026-12-22 - Review questions answered and noted in TODO.txt
+2026-12-22 - Finished items marked DONE in TODO.txt, and repository review findings added to it
+2026-12-22 - Split TODO.txt: CHANGES section moved to this file, dated list started
+
+2026-10-20 - Clay Aven and Clay Chamber plan / elevation drawings updated (Phil) [svn]
+2026-10-18 - Clay Chamber surveyed [file], added to LabyrinthIndex (Phil) [svn]
+2026-10-18 - Added Clayman / Clay Aven (surveyed 2026-08-23 [file]) to LabyrinthIndex and updated LabyrinthPlan (Phil) [svn]
+2026-10-18 - Added ThropeElevation2026 (surveyed 2026-05-09 [file]), centreline only and not yet in nidderdale.th (Phil) [svn]
+2026-10-18 - nidderdale.th, nidderdale.thconfig and PublishSections.thconfig updated (Phil) [svn]
+2026-06-28 - Lofthouse Pot centreline updated and outputs regenerated (Nick) [svn]
+2026-05-11 - Added PlanetElevation2026, Planetarium and avens (surveyed 2026-05-09 [file]), plus PlanetariumE elevation (Phil) [svn]
+2026-04-12 - Added Double Fox Aven (surveyed 2026-04-11 [file]) (Phil) [svn]
+2026-04-12 - NidderdaleFixedPoints updated (Phil) [svn]
+2026-01-25 - Added Limley Western Choke (surveyed 2025-11-22 [file]) and updated the limley drawings (Phil) [svn]
+2025-11-23 - Digitised survey plans updated: October Passage, Labyrinth, Limley Inlet, Nurgatory, Old Year, Pillar Crawls, Timber Passage, Goyden and New Goyden Downstream Sumps.  Manchester Hole plan also updated (Phil) [svn]
+2025-11-22 - Original (digitised) Limley Lead Mine files and _layouts.mp updated (Phil) [svn]
+2025-11-01 - Added Limley Lead Mine air shaft survey (surveyed 2025-10-01 [file]) (Phil) [svn]
+2025-05-05 - Added / updated extended elevations: Church Pot, Manchester Hole, Back Steps, New Goyden (Phil) [svn]
+2024-12-17 - Presumed connection overlay updated, with labels on Test of Faith and Beet Route Sump (Phil) [svn]
+2024-12-04 - Plans updated: Church Pot, Mud Hall, Turf Passage, Lesser Stream Passage, Ball of String, Hardy Pools (Phil) [svn]
+2024-09-28 - Manchester Hole and Bax Pot entrances corrected, using Trimble Catalyst GPS [file]
+2024-08-15 - Beet Route canal fixed (Nick) [file]
+2024-07-24 - Digitised Pillar Crawls and Timber Passage (Phil) [file]
+2024-07-24 - Added Quick Win Rift (surveyed 2024-07-23 [file]) (Phil) [svn]
+2024-07-01 - Digitised Ball of String Passage (Phil) [file]
+2024-04-22 - Digitised Lesser Stream Passage (Phil) [file]
+2024-04-21 - Duplicate survey data commented out: Aquamole / Frog Pot, Goyden 2 / Gargett Way, PlanHard / Astronomers (Phil) [file for Aquamole and PlanHard, svn for the rest]
+2024-04-21 - Added _legend.txt to control legend descriptions (Phil) [svn]
+2024-04-19 - Digitised Labyrinth (incl. New Stream Passage and Carbide Tin Passage) and Worm Drive (Phil) [svn]
+2024-04-17 - Digitised Limley Inlet and Upper / Lower Nurgatory (Phil) [svn]
+2024-04-13 - Digitised Turf Passage and Old Year (Phil) [svn]
+2024-04-01 - Added Back Steps (surveyed 2024-03-23 [file]) (Nick) [svn]
+2024-03-21 - Added Hazel Close Cave and Top Entrance (surveyed 2024-03-20 [file]) (Phil) [svn]
+2024-03-21 - Added New Goyden fault lines, from the ULSA / YURT survey (Phil) [svn]
+2024-03-19 - Added OSM image overlay (Phil) [svn]
+2024-03-17 - Added surface flags to the surface surveys, so they are left out of the totals (Phil) [svn]
+2024-03-16 - Digitised Goyden Mainstream Extension (Phil) [file]
+2024-03-14 - Digitised October Passage (Phil) [file]
+2024-03-13 - Digitised Hardy Pools extension (Phil) [svn]
+2024-03-11 - Added BSD logo to XTherionFiles (Phil) [svn]
+2024-03-11 - Goyden surveys moved into the goyden main folder (Phil) [svn, inferred from 85 files committed together]
+2024-03-09 - Pyridine (Phil, Howard) and A Junction (Nick) surveyed [file]
+2024-03-06 - Digitised Limley Lead Mine (Phil) [svn]
+2024-03-06 - Added global layout templates, _globallayouts.thc (Phil) [svn]
+2024-03-05 - Added Old Quarry Pot, Pigskin Pot and the surface survey between them (surveyed 2024-02-24 [file]) (Phil) [svn]
+2024-03-05 - Added Creative Commons icons (Phil) [svn]
+2024-02-25 - Digitised Goyden and New Goyden Downstream Sumps (Phil) [file]
+
+
+ORIGINAL CHANGES NOTES
+----------------------
+Moved from TODO.txt with the wording unchanged.  Written on or before 2024-12-04 (TODO.txt last saved), in no particular date order.
+
+* create a version with no labels other than XL - CAN'T DO THIS, WITHOUT APPLYING SCALE TO ALL WALLS!  STICK WITH M AND CHANGE SCALE OF FONTS (-layout landscape)
+* add boulders in stream of Goyden downstream start of Sump 7 - DONE
+* There is something wrong with the stations / warp at the very end of Beetroot Sump ####Fixed, station 18 and 19 were swapped around####
+* Quick Win Rift - surveyed
+* Complete Chris' sections surveys (Goyden, New Goyden, Other) for publication - NEED MORE INFORMATION AND COMPLETION OF O/S SURVEYS BEFORE THIS CAN BE COMPLETED
+* LabyrinthSP2 has reversed flowsone line with pillar (makes white blob)?  outline -in removed
+* Included Pitch lengths for Frog Pot (entrance c9, Toad U So is 22m)
+* Included Pitch lengths for Church Pot (6m & 3M)
+* the 3d file output appears to have some duplicate surveys, needs fix and check therion, if it's been double counted in places the stats are going to be wrong
+	- Aquamole and Frog Pot (th files have duplicate data and then additional in one) - DONE - COMMENTED OUT 1.0 to 1.28 IN AQUAMOLE
+	- Goyden 2 and Gargett Way (th files look like they are the same) - DONE (GargettWay 1.16 onwards commented out, Goyden 2 1.0 to 1.16 commented out)
+	- PlanHard (Astronomers) and new Astronmers - DONE
+* Added top level controlled legend.txt file so legend despcriptions can be turned on and off, amendments to name etc.
+* Digitised version of Turf Passage - Pitch
+* Digitised version of Old year added
+* Back Steps (and offset produce) added, no need for offset
+* Add label at bottom of Sump 8 - 1km / 2km to Nidd House Risings
+* Manchester Hole - Does the stream, go obvious route, via the duck to Sump 1. Sump2 etc (where does it reappear - this is not shown on the survey) - added otline route
+* Added an OSM image as an overlay, so no need for:
+	- Need to survey riverbed from Guscott pot to beyond sinks for Manchester Hole   (Check file GoydenSystemSurface.pdf in output, this uses an OSM map, alternative to manual survey of surface?)
+	- Need to survey road from Limley farm entrance to far side of railway tunnel, incl sealed railway tunnel. (Check file GoydenSystemSurface.pdf in output, this uses an OSM map, alternative to manual survey of surface?)
+* Added a new SurfaceOverlay, digitised from OSM but using the Surface 1 data for points.  (Temporary until new suface survey done?) - REDUNDANT, SEE ABOVE
+* Added Example GoogleEarth imagary embedded overlay as an example (to review / discuss)
+* Survey stats are including Surface data in the total.  Need to exclude.	-  added "flags surface", some surface ones had it on, some not.  
+* added in a number of 'presumed sumps'  Static sump to pillar pot, SS to Goyden2, Main Inlet to 'Shakleton'
+* Change the line water symbols to point (L)
+* Added fault lines to Ne Goyden based on the ULSA / YURT survey.  Included on overlays.th
+* Add TODO file at root level (this document)
+* Add XTherionFiles folder at root level for images / generic template call
+* Create global layout templates (custom_border, custom_lines, custom_scalebar)
+* Add call to generic template from nidderdale.thconfig
+* Added new surveys for OQP and Pigskin (turned off in thconfig)
+* Change name from "Nidderdale Plan" to "Goyden Cave System, Nidderdale, United Kingdom" - preferences?
+* Offset Eternal Optimest for clarity
+* Added map-comment, doc-author etc into nidderdale.thconfig (but needs moving into generic template)
+* Creative commons icon  / licenses (into XTherionFiles)
+* added sump and water areas in Goyden2SP1, also left gap for october passage connection BUT scale of river not clear between Little Sump and Sump 2
+* Tidied up gradients in Mud Hall (made all M)
+* hid cross section from Goyden3
+* Labels (note: these will need review based on publications requirements and not all done)
+	- All entrances capitals and XL (NEW GOYDEN)
+	- All main named sections, XL (Crater Passage)
+	- All comments / other, L (duck)
+	- P99, c99 L
+	- general offset labels from passage, and split over new lines
+	- Change line label (Cap Left Crawl and Cap Left Crawl) to points (to discuss, I prefer lines but changed for consistency and to discuss - publications / scaling requirements)
+	- Hidden New Goyden and Thrope entrance labels from Surface survey and added to respective section (for printing individual sections)
+	- Added Frog Pot entrance label
+	- Added Middle Sump, Downstream Sump 1, Planetarium and Astronomers label to NewGoyden and PlanHard 
+	- Added mudsumps and Clay Tunnel label to LabyrinthPlan.th2 section
+	- moved labels from Eternal Optimist from main scraps into offset scrap (and removed connection wording)
+	- added Guscott Pot labels
+	- added Howgill Pot label to surface?  No u/g survey?
+	- added Dye Hard Inlet lable and 25m aven & dig
+* Digitise Goyden Downstream Sumps - done.  I've equated in two points, sump start (New Goyden) and 1.69 in Aguamole.  it creates some warp, but not as much if linked sump to Goyden. Probably as good as it will get without origianl data / re-survey
+	- split into two, had to shorten one.  there is obvious error in the old survey (either doubled up stations or scale was wrong on part of it.  Error got progressively worse as reached end of survey / dive?
+* Digitise New Goyden Downstream Sumps - done.  linked to point 1.59 on PlanHard.  Included Caravan Trail as well, but had to link to same 1.59 and have not digitised as too small (circa 237m according to CDG - need good quality copy of survey)* Pyradine - A junction - DONE
+* extension beyond Hardy Pools sump - DIGITISED
+* Caravan Trail (CDG 112) - DIGITISED
+* October Passage - DIGITISED
+* Planetarium, added in new astronmers and avens, linked to 1.69.  Added in slopes and boulders 
+* List of surveyors or “Black Sheep Diggers”? - I've temporarily reverted to surveyors over BSD, as there was spelling mistake in one of them.  List of surveyors better if ever want to do 'explo' stats etc.?
+* in nidderdale.th file create new map for surface scraps.  This then can be controlled with a different colour in the thconfig
+* Review legend and hidden some options (rock edges, border, presumed border, x3 blocks, cross-section, flowstone) - mainly where multiples of same, can be reviewed in thconfig.
+* added presumed sump connection between Goyden2SP1 and GoydenSP1
+* added LimleyLeadMine digitised.  NEED accurate GPS
+* added pitch / length for Crater Chamber (9m)
+* Removde mud points (approx, 3 areas only)
+* 25m aven UP is using ceiling step down (as if looking from the top).  Reversed
+* Made MUD SUMP a sump? (it's bailable, but decision to show as sump)
+* there is a cross-section (line) visible somewhere (as shows in legend).. Need to find it and hide.  Didn't find it, so hidden all cross-sections.
+* add sump length and depth - Sump Index only has lengths
+* completed Caravan Trail Details
+* Need to add Grade 3 label for the sumps 
+* added PublishSections.thconfig and new maps in nidderdale.th. 
+	* These are for Chris' publication requirements (x3 sections).  Sections 1 and 2 'ready' but need review and the missing bits confirmed / surveyed!
+* created new line l_u_hydro for showing proposed connections on an overlay (use with line u and options -subtype hydro)
+	* added an overlay - warning this generates "equate used to define new station" warning (can be ignored).  There is probably a better way to do this....
+		* added proposed links (via on/off overlay)
+			- eastern trunk route (Crater to Sump 8)
+			- Bridge Hall to Guscott
+			- October to Guscott
+			- Guscott to North
+			- Beet route to Frog
+* Agreed to move into Main Folders (Goyden / NewGoyden etc.).  At present just folder hierarchy call for each, but could be moved into indexes in future....
+* BSD logo (into XTherionFiles) - added into XtherionFile folder and added to main Nidderdale.pdf
+* Digitised Hardy Pools Sump extension, plus added detail into Hardy Pools 
+* First duck and then climbs in roof in Clay Tunnel
+* Missing water flow points in various places
+	* i.e water flow from Manchester to Goyden?
+* Removed output folders.  All lower level now generate locally (may have missed a few - will error).  Root > Output to be used only for NIdderdale (master survey) and 'distinct' caves (Goyden, New Goyden, TT etc.) - TBC
+* Renamed Beetroot to Beet Route on th2 (rename folders / files in long run?)
+* Beetroot - Beetroute canal ####Fixed 15.08.24 NB####
+- Stream - Planetarium
+* Amend Nidderdale.pdf output to more descriptive name "GoydenPotCaveSystem" or similar?
+* On PresumedConnections overlay add:
+	* Pigskin > Proudler to Dye Hard Inlet (dye traced)
+	* Pigskin > Covid Way to NG 25m aven
+	* OQP to Astronomers - NO POINT ADDING THIS UNTIL PROPER GPS WORK COMPLETE

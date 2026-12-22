@@ -32,7 +32,6 @@ copyright 2018 "GNU GPL"
   
   ############
   cs OSGB:SE
-  declination 1.6 degrees
   ############
 
 data normal from to tape compass clino ignoreall

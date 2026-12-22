@@ -24,7 +24,6 @@ survey Surface1
 
 centreline
 cs OSGB:SE
-declination 1.6 degrees
 
 copyright 2017 "GNU GPL"
 
