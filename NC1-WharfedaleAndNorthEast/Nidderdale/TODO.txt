@@ -63,11 +63,13 @@ ERRORS (fix first)
 	- New Goyden Pot was 13m from the surveyed entrance and 12m too high - DONE 2026-12-22, now 10153 75420 196m
 	- most other heights are 4 to 20m above LIDAR
 * Entrance fixes used in the surveys are above LIDAR ground level: Hazel Close +23m, Hazel Close Top +14m, Tom Taylors +7m, Old Quarry Pot +6m, Lofthouse / Low Eglins +5m, Goyden / Church Pot +4m, Manchester Hole / Bax Pot / Pigskin +3m
-* GoydenMainStreamExtension.th - 14.8m error in a 37.5m loop (stations 7 to 11), and leg 2-3 has zero length.  Check against the original
+* GoydenMainStreamExtension.th - 14.8m error in a 37.5m loop (stations 7 to 11), and leg 2-3 has zero length.  Check against the original - DONE 2026-12-22, leg 7A-7B changed from 1.25m to 12.5m (0.1cm in the spreadsheet should be 1.0cm), error now 4.5m.  Leg 2-3 is zero in the spreadsheet too, left as it is
+* Check date: FrogPotIndex explo-date 2020.08.20 is a year after its survey date - DONE 2026-12-22, survey date now 2020.08.20
+* OldYearSeriesIndex survey date 2018.06.03 was a year before Old Year was explored - DONE 2026-12-22, now 2019.06.22
 * PublishSections.thconfig does not build - every select is commented out, so it draws everything at 1:50 and one scrap is too big
-* explo-date written as dd.mm.yy is misread, needs yyyy.mm.dd: NorthChokeIndex, NorthChoke, LowerNorthChoke, NCOxbow, FrogPotIndex, LabyrinthIndex, OldYearSeriesIndex
-* OldYearSump.th line 21 - date and team are on one line, so Nick's credit is lost
-* nidderdale.thconfig - layout FoxPresentation is missing an endcode, so the settings after it will not apply
+* explo-date written as dd.mm.yy is misread, needs yyyy.mm.dd: NorthChokeIndex, NorthChoke, LowerNorthChoke, NCOxbow, FrogPotIndex, LabyrinthIndex, OldYearSeriesIndex - DONE 2026-12-22
+* OldYearSump.th line 21 - date and team are on one line, so Nick's credit is lost - DONE 2026-12-22
+* nidderdale.thconfig - layout FoxPresentation is missing an endcode, so the settings after it will not apply - DONE 2026-12-22, but that map is switched off so not checked on a drawing
 
 SMALLER FIXES
 * Areas that do not close: BackStepsSP1, goy3SP1, NewGoydenSP4

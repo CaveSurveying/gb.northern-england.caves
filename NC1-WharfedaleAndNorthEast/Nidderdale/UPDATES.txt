@@ -11,6 +11,12 @@ in December 2026 from the repository itself.  How each date was found is shown a
 
 DATED LIST
 ----------
+2026-12-22 - FrogPotIndex: survey date changed from 2019.07.21 to 2020.08.20 (Lynne)
+2026-12-22 - Corrected explo-date format in NorthChokeIndex, NorthChoke, LowerNorthChoke, NCOxbow, FrogPotIndex, LabyrinthIndex and OldYearSeriesIndex, so Therion now reads them
+2026-12-22 - OldYearSeriesIndex: survey date changed from 2018.06.03 to 2019.06.22 (Lynne)
+2026-12-22 - OldYearSump: date and team split onto separate lines, so Nick is credited
+2026-12-22 - nidderdale.thconfig: added the missing endcode to layout FoxPresentation
+2026-12-22 - GoydenMainStreamExtension: leg 7A to 7B corrected from 1.25m to 12.5m after checking against the 1977 CUCC plan.  Loop error goes from 14.8m to 4.5m, total length from 8883m to 8895m
 2026-12-22 - NidderdaleFixedPoints: corrected Lower Canal Cave, Four Ways Junction, Limley Air Shaft, Caravan Trail Dig and New Goyden Pot, and fixed label typos
 2026-12-22 - Flagged the resurveyed OldYear, OldYearSump and Carbide Tin Passage (Lab2 8.0 to 8.2) as duplicates, as the digitised versions are drawn.  Total length goes from 8919m to 8883m
 2026-12-22 - Removed the wrong manual declinations from Surface1, TTMain, TTLower, LofthousePot, HazelCloseCave and HazelCloseCaveTopEntrance, so Therion works them out from the survey dates

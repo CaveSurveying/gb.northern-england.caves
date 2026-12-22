@@ -31,7 +31,7 @@ copyright 2018 "GNU GPL"
 
   instrument  instruments "Nick Disto "
 
-  explo-date 08.06.18
+  explo-date 2018.06.08
 
 data normal from to tape compass clino ignoreall
   extend right
