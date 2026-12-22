@@ -364,7 +364,7 @@ line wall -id l48-2026-9954
   smooth off
 endline
 
-line wall
+line wall -id MainInletWallE
   1920.0 9968.0
   1910.78 9978.54 1939.74 10066.75 1926.0 10064.0
   1906.0 10060.0 1829.0 9950.0 1814.0 9966.0
@@ -375,7 +375,7 @@ line wall
   smooth off
 endline
 
-line wall
+line wall -id MainInletWallW
   1595.65 10350.0
   1599.65 10314.0 1608.0 10156.0 1618.0 10142.0
   1628.0 10128.0 1636.0 9996.0 1616.0 9970.0
@@ -498,9 +498,17 @@ endline
 
 area sump
   l221-1878-9902
+  MainInletWallE
   l508-1676-10683
+  MainInletSumpEnd
   l509-1589-10733
+  MainInletWallW
 endarea
+
+line border -id MainInletSumpEnd -subtype invisible -clip off
+  1582.61 11243.48
+  1519.57 11126.09
+endline
 
 point 1369.5652173913043 7960.869565217391 continuation -scale l -text "dig in tube?" -attr who "BSD" -attr what aven -attr priority Low -attr ref plan #-explored 0m
 

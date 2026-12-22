@@ -72,7 +72,7 @@ ERRORS (fix first)
 * nidderdale.thconfig - layout FoxPresentation is missing an endcode, so the settings after it will not apply - DONE 2026-12-22, but that map is switched off so not checked on a drawing
 
 SMALLER FIXES
-* Areas that do not close: BackStepsSP1, goy3SP1, NewGoydenSP4
+* Areas that do not close: BackStepsSP1, goy3SP1, NewGoydenSP4 - DONE 2026-12-22
 * Scrap outlines that cross themselves: BeetRootSP2, CapLeftTunnelSP1, doubleFoxAven-avenMidp, FrogPotSP3, GoydenDownstreamSumpsP2 / P3, GuscottSP2, Lab2SP2 / SP3, LabyrinthDigitisedP2, LabyrinthSP3, LesserStreamPassageP1, LowerNorthChokeSP1, ManHoleSP3, MudHallSP5, NCOxbowSP1, NewGoydenSP6 / SP10, PillarCrawlsP1, PillarPotSP1, ScaffoldTraversePlan, ShackletonsSP3, TestOfFaith2SP1
 * Label typos:
 	- NewGoydenDownstreamSumpsP.th2 - "Apporx." (line 180), and "(" missing before Length on Sumps 1, 2, 3, 4, 5 and 7 (lines 184 to 196)
