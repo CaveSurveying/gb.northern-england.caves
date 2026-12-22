@@ -56,9 +56,11 @@ ERRORS (fix first)
 * HazelCloseCave.th line 21 and HazelCloseCaveTopEntrance.th line 20 - declination -1.4, but should be about 0 for 2024 - DONE 2026-12-22, declination lines removed
 	- simplest fix for all of these is to remove the declination lines and let Therion work it out from the date - DONE 2026-12-22
 * NidderdaleFixedPoints.th:
-	- Lower Canal Cave is 1007 7355, probably should be 10070 73550 (plots many km away)
-	- Four Ways Junction 263m is about 50m above ground, probably a GPS ellipsoid height
-	- Limley Air Shaft is 201m here but 227m in limley.th (LIDAR about 225m)
+	- Lower Canal Cave is 1007 7355, probably should be 10070 73550 (plots many km away) - DONE 2026-12-22, now 10070 73550 165m.  Grid reference not confirmed from another source
+	- Four Ways Junction 263m is about 50m above ground, probably a GPS ellipsoid height - DONE 2026-12-22, now 213m
+	- Limley Air Shaft is 201m here but 227m in limley.th (LIDAR about 225m) - DONE 2026-12-22, now 225m
+	- Caravan Trail Dig 250m was 37m above ground - DONE 2026-12-22, now 213m
+	- New Goyden Pot was 13m from the surveyed entrance and 12m too high - DONE 2026-12-22, now 10153 75420 196m
 	- most other heights are 4 to 20m above LIDAR
 * Entrance fixes used in the surveys are above LIDAR ground level: Hazel Close +23m, Hazel Close Top +14m, Tom Taylors +7m, Old Quarry Pot +6m, Lofthouse / Low Eglins +5m, Goyden / Church Pot +4m, Manchester Hole / Bax Pot / Pigskin +3m
 * GoydenMainStreamExtension.th - 14.8m error in a 37.5m loop (stations 7 to 11), and leg 2-3 has zero length.  Check against the original
@@ -74,7 +76,7 @@ SMALLER FIXES
 	- NewGoydenDownstreamSumpsP.th2 - "Apporx." (line 180), and "(" missing before Length on Sumps 1, 2, 3, 4, 5 and 7 (lines 184 to 196)
 	- "Gaskill's" (GoydenP.th2 line 220) or "Gaskell's" (ChurchPotP.th2 line 548)
 	- "Zannusi" (MudHallPlan.th2 line 1354) or "Zanussi" (NidderdaleFixedPoints.th line 130)
-	- NidderdaleFixedPoints.th - "Lesser Steam Pot" (line 75), broken <br> on Low Eglin's (line 301), "205n" on Dry Wath (line 355)
+	- NidderdaleFixedPoints.th - "Lesser Steam Pot" (line 75), broken <br> on Low Eglin's (line 301), "205n" on Dry Wath (line 355) - DONE 2026-12-22
 * nidderdale.thconfig lines 84 and 85 - fixed length 8749m and depth 75m, Therion now calculates 8919m and 77m.  Text says New Goyden Downstream Sumps are included, but the truncated map leaves them out
 * Output folders missing for: CapLeftTunnel, BRCanal, BeetRoot, BeetRootSump, Lab2, OldYear, OldYearSump, TTMain, TTLower, TTSurface, FrogPot, FPUpstreamSump, Shackletons
 * QGIS:

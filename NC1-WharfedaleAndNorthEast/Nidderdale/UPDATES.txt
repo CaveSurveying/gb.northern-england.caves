@@ -11,6 +11,7 @@ in December 2026 from the repository itself.  How each date was found is shown a
 
 DATED LIST
 ----------
+2026-12-22 - NidderdaleFixedPoints: corrected Lower Canal Cave, Four Ways Junction, Limley Air Shaft, Caravan Trail Dig and New Goyden Pot, and fixed label typos
 2026-12-22 - Flagged the resurveyed OldYear, OldYearSump and Carbide Tin Passage (Lab2 8.0 to 8.2) as duplicates, as the digitised versions are drawn.  Total length goes from 8919m to 8883m
 2026-12-22 - Removed the wrong manual declinations from Surface1, TTMain, TTLower, LofthousePot, HazelCloseCave and HazelCloseCaveTopEntrance, so Therion works them out from the survey dates
 2026-12-22 - Review questions answered and noted in TODO.txt

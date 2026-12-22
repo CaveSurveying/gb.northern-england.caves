@@ -8,7 +8,7 @@ survey NidderdaleFixedPoints -title "GPS Locations<br><it>Nidderdale, United Kin
 cs OSGB:SE
   
 station LimleyAirShaft "Limley Air Shaft"
-fix LimleyAirShaft      09936 75737 201   #Phil's Garmin Instinct 2 m19/10/2024
+fix LimleyAirShaft      09936 75737 225   #Phil's Garmin Instinct 2 m19/10/2024 ##corrected 2026-12-22, was 201, height from LIDAR
 
 station AngramCave "Angram Cave"
 fix AngramCave              04600 76600  361
@@ -72,7 +72,7 @@ fix HowSteanTunnel        09210 73450 200
 station HowgillPot "Howgill Pot"
 fix HowgillPot            10140 75380 208
 
-station LesserStreamPot "Lesser Steam Pot"                            
+station LesserStreamPot "Lesser Stream Pot"                            
 fix LesserStreamPot         09980 76140 224
 
 station LimleyPot "Limley Pot"  
@@ -88,14 +88,14 @@ station LofthousePot "Lofthouse Pot"
 fix LofthousePot            10069 73480 174
 
 station LowerCanalCave "Lower Canal Cave"
-fix LowerCanalCave           1007 7355 174
+fix LowerCanalCave           10070 73550 165  ##corrected 2026-12-22, was 1007 7355 174, height from LIDAR
 
 station ManchesterHole "Manchester Hole"
 fix ManchesterHole            10005.528 76400.013 223.76    ####Corrected 28.09.24 Trimble Catalyst####
 #fix ManchesterHole           10009 76403 206 ##2024 Phil's Garmin eTrex Touch 25
 
 station NewGoydenPot "New Goyden Pot"
-fix NewGoydenPot              10154 75407 208 
+fix NewGoydenPot              10153 75420 196  ##corrected 2026-12-22, was 10154 75407 208, now surveyed entrance position
 #fix NewGoydenPot              10165 75422 190 ##2024 Phil's Garmin eTrex Touch 25
 
 station NiddHeadRisingNWRising "Nidd Head Rising NW Rising"         
@@ -134,10 +134,10 @@ station TomTaylorsCave "Tom Taylors Cave"
 fix TomTaylorsCave 09374 73529 190
 
 station CaravanTrailDig "Caravan Trail Dig"
-fix CaravanTrailDig 10239 75195 250  ##2024 Phil's Garmin eTrex Touch 25
+fix CaravanTrailDig 10239 75195 213  ##2024 Phil's Garmin eTrex Touch 25 ##corrected 2026-12-22, was 250, height from LIDAR
 
 station FourWaysJunctionRL "Four Ways Junction RL"
-fix FourWaysJunctionRL 10244 75185 263 ##2025 Roo Walter's Trimble
+fix FourWaysJunctionRL 10244 75185 213 ##2025 Roo Walter's Trimble ##corrected 2026-12-22, was 263, height from LIDAR
 
 station AstroBeacon "Astronomer's Beacon"
 fix AstroBeacon 10175 75479 197  ##2024 Phil's Garmin eTrex Touch 25
@@ -152,7 +152,7 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
   scrap LimleyAirShaftLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name LimleyAirShaft
-      point 0 0 label -scale l -align left -text [Limley Air Shaft<br><it>SE 09936 75737 201m]
+      point 0 0 label -scale l -align left -text [Limley Air Shaft<br><it>SE 09936 75737 225m]
     endscrap 
     
     
@@ -208,7 +208,7 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
      scrap ChurchPotLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name ChurchPot
-      point 0 0 label -scale l -align left -text [Church Pot<br><it>SE 09959 76033 217 224m]
+      point 0 0 label -scale l -align left -text [Church Pot<br><it>SE 09959 76033 224m]
     endscrap
                 
     scrap CliffWoodSinkLoc -proj plan
@@ -298,13 +298,13 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
    scrap LowEglinsLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name LowEglins
-      point 0 0 label -scale l -align left -text [Low Eglin's br><it>SE 09471 73492 190m]
+      point 0 0 label -scale l -align left -text [Low Eglin's<br><it>SE 09471 73492 190m]
     endscrap
     
    scrap LowerCanalCaveLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name LowerCanalCave
-      point 0 0 label -scale l -align left -text [Lower Canal Cave<br><it>SE 1007 7355 174m]
+      point 0 0 label -scale l -align left -text [Lower Canal Cave<br><it>SE 10070 73550 165m]
     endscrap
 
     scrap ManchesterHoleLoc -proj plan
@@ -316,7 +316,7 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
     scrap NewGoydenPotLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name NewGoydenPot
-      point 0 0 label -scale l -align left -text [New Goyden Pot<br><it>SE 10154 75407 208m]
+      point 0 0 label -scale l -align left -text [New Goyden Pot<br><it>SE 10153 75420 196m]
     endscrap
 
     scrap NiddHeadRisingNWRisingLoc -proj plan
@@ -352,13 +352,13 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
     scrap DryWathEntranceLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name DryWathEntrance
-      point 0 0 label -scale l -align left -text [Dry Wath Entrance<br><it>SE 10177 75514 205n]
+      point 0 0 label -scale l -align left -text [Dry Wath Entrance<br><it>SE 10177 75514 205m]
     endscrap
 
     scrap LimleyLeadMineLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name LimleyLeadMine
-      point 0 0 label -scale l -align left -text [Limley Lead Mine <br><it>SE 10074 75745 214 219m]
+      point 0 0 label -scale l -align left -text [Limley Lead Mine <br><it>SE 10074 75745 214m]
     endscrap
 
     scrap ThropeEdgePotLoc -proj plan
@@ -382,13 +382,13 @@ fix 25mAvenBeacon 10200 75508 203 ##2024 Phil's Garmin eTrex Touch 25
   scrap CaravanTrailDigLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name CaravanTrailDig
-      point 0 0 label -scale l -align left -text [Caravan Trail Dig<br><it>SE 10239 75195 250m]
+      point 0 0 label -scale l -align left -text [Caravan Trail Dig<br><it>SE 10239 75195 213m]
     endscrap 
     
       scrap FourWaysJunctionRLLoc -proj plan
       point 2 0 entrance -scale l
       point 0 0 station -name FourWaysJunctionRL
-      point 0 0 label -scale l -align left -text [Four Ways Junction RL<br><it>SE 10244 75185 263m]
+      point 0 0 label -scale l -align left -text [Four Ways Junction RL<br><it>SE 10244 75185 213m]
     endscrap 
 
 ###BUILD MAPS
