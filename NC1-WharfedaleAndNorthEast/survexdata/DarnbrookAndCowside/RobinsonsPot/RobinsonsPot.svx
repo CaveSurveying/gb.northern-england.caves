@@ -1,0 +1,37 @@
+*BEGIN RobinsonsPot
+
+  *CS OSGB:SD
+  *CS out OSGB:SD 
+  
+  *INFER exports on
+  
+  ;*INCLUDE RobinsonsPot-recon
+  *INCLUDE RobinsonsPot-recon-grid
+  
+ *DECLINATION auto 				89897 70559 322 ; 54.130989 -2.156461
+  *FIX RobinsonsPot-Surface.4  	89897 70559 322	; Top corner of the road bridge wall, gate hinge side 
+  
+  *FIX Sump1 REFERENCE	89751.525 70563.881 288	;Roo's GPS of radio location 54° 7'51.00"N 2° 9'30.00"W 340m 389751.525 470563.881 70563.881 Radio location of static sump 1 dive base 
+  *FIX Aven	REFERENCE	90005.039 70285.148	288	;Roo's GPS of radio location 54° 7'42.00"N 2° 9'16.00"W 
+  
+  
+  *EQUATE   entrance RobinsonsPot-1.0
+  *ENTRANCE	entrance
+
+
+
+*INCLUDE RobinsonsPot-Surface
+*INCLUDE RobinsonsPot-1
+*INCLUDE RobinsonsPot-2
+*INCLUDE RobinsonsPot-sumps
+*INCLUDE RobinsonsPot-3
+
+
+*EQUATE	RobinsonsPot-Surface.0 		RobinsonsPot-1.0
+*EQUATE	RobinsonsPot-1.13			RobinsonsPot-2.0
+*EQUATE	RobinsonsPot-2.63			RobinsonsPot-sumps.S1-start
+*EQUATE	RobinsonsPot-sumps.s2-end	RobinsonsPot-3.19
+;*EQUATE RobinsonsPot-1.2		RobinsonsPot-recon.path5370.17
+*EQUATE RobinsonsPot-1.1		RobinsonsPot-recon-grid.path5370.19
+
+*END RobinsonsPot

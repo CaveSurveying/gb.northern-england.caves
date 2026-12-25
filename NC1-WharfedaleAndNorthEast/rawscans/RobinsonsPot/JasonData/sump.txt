@@ -1,0 +1,4 @@
+bearing 135
+80m 135 bearing  sump2
+70m 135 bearing dry passage
+330m  135 bearing 1st sump

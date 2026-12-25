@@ -1,0 +1,11 @@
+*BEGIN RobinsonsPot-sumps
+
+;*CALIBRATE declination 0.5
+
+*DATE 2022.05.21
+
+S1-start S1-end 	330	135  0 	;estimated length and bearing for 1st sump
+S1-end  S2-start	70	135  0	;estimated length and bearing for dry passage inbetween sumps 1 and 2
+S2-start s2-end		80	135  0	;estimated length and bearing for sump2
+
+*END RobinsonsPot-sumps
