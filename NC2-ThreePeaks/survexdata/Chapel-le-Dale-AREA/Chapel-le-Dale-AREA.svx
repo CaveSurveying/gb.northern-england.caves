@@ -33,6 +33,7 @@
 *include Southerscales/Southerscales.svx 
 *include Sunset/Sunset.svx 
 *include Surface/SurfaceMaster.svx
+*include FaultPot/FaultPot.svx
 ;*include KnackerTrapper/KnackerTrapper.svx
 
 
