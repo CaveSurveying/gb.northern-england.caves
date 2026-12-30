@@ -12,6 +12,7 @@
 *Include Sunset7.svx ;Stalagmites to Final choke
 *Include Sunset8.svx ;Shake Cavern extension
 *Include Sunset9.svx ;Passage under Braithwaite
+*include LittleSunset2.svx
 
 *Equate Sunset1.1 Sunset2.23
 *Equate Sunset1.37 Sunset2.1
@@ -22,5 +23,6 @@
 *Equate Sunset6.1 Sunset8.1
 *Equate Sunset7.1 Sunset6.34
 *Equate Sunset1.19 Sunset9.10
+*equate Sunset1.90 LittleSunset2.8
 
 *end Sunset

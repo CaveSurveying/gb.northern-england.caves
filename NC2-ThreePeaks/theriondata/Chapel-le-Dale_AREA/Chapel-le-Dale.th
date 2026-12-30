@@ -10,6 +10,7 @@ input Roaring/Roaring.th
 input Southerscales/Southerscales.th
 input Sunset/Sunset.th
 input Surface/Surface.th
+input KnackerTrapper/KnackerTrapper.th
 
 map plan -projection plan
   plan2@BlackShiver
@@ -20,6 +21,7 @@ map plan -projection plan
   plan@Meregill
   plan@Southerscales
   plan@Roaring
+  plan@KnackerTrapper
 endmap
 
 equate 1@HighDouk1.HighDouk 63@Hardrawkin
@@ -37,6 +39,7 @@ equate 1@Surface4.Surface 66@Surface2.Surface
 equate 14@Surface4.Surface 19@Roaring1.Roaring
 equate 1@Surface3.Surface 59@BlackShiver5.BlackShiver
 equate 3@Southerscales6.Southerscales 10@GreatDouk14.GreatDouk
+equate 1@KT7.KnackerTrapper 53@Surface2.Surface
 
 join S1@GreatDouk14.GreatDouk S1@Southerscales6.Southerscales
 join S2@Hardrawkin S1@HighDouk1.HighDouk

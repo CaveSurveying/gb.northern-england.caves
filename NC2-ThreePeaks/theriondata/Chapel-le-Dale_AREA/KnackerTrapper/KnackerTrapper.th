@@ -7,7 +7,7 @@ input 3/KT3
 input 4/KT4
 input 5/KT5
 input 6/KT6
-
+input 7/KT7
 
 
 ###Joins, connecting scraps on the surveys###
@@ -17,24 +17,25 @@ join S1@KT1 S1@KT4
 join S1@KT4 S3@KT6
 join S1@KT4 S2@KT6
 join S2@KT6 S3@KT4
+join S1@KT1 S4@KT7
 
 ###Equates, connecting points on surveys###
 equate 21@KT1 31@KT4
 equate 5@KT1 1@KT3
 equate 9@KT4 1@KT5
 equate 35@KT6 27@KT4
-
+equate 50@KT7 1@KT1
 
 
 ###Map, to create overall map. Input individual survey maps to create the whole###
 map plan -projection plan
   plan@KT3 [-30 0 m] none
   break
+  plan@KT7
   plan@KT1
   plan@KT6
   plan@KT5
   plan@KT4
-  
 endmap
 
 endsurvey

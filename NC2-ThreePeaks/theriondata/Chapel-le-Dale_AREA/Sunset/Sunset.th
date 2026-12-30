@@ -11,6 +11,7 @@ input 6/Sunset6.th #Shake cavern to stalagmites
 input 7/Sunset7.th #Stalagmites to final choke
 input 8/Sunset8.th #shake cavern extension
 input 9/Sunset9.th #passage under Braithwaite
+input LittleSunset2/LittleSunset2.th #sunset oxbow, connection passage and most of upstream in little sunset
 
 ###Joins, connecting scraps on the surveys###
 join S4@Sunset1 S1@Sunset2
@@ -32,6 +33,7 @@ equate 4@Sunset4 1@Sunset5
 equate 1@Sunset6 1@Sunset8
 equate 1@Sunset7 34@Sunset6
 equate 19@Sunset1 10@Sunset9
+equate 90@Sunset1 8@LittleSunset2
 
 
 ###Map, to create overall map. Input individual survey maps to create the whole###
@@ -39,6 +41,7 @@ map plan -projection plan
   plan@Sunset2
   break
   plan@Sunset1
+  plan@LittleSunset2
   plan@Sunset9
   plan@Sunset3
   plan@Sunset4 

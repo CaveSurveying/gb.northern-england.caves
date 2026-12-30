@@ -1,0 +1,110 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -1574.80 -3464.57 10629.92 787.40
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "KT7.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap KT7-ee -projection extended
+copyright 2026 "Open" #"CC BY-NC-SA 4.0"
+
+point 0.0 0.0 station -name 1
+
+point 55.397354 -278.64102 station -name 2
+
+point 291.25012 -417.203 station -name 3
+
+point 538.3291 -498.65173 station -name 4
+
+point 773.09753 -529.9871 station -name 5
+
+point 1118.1449 -560.91205 station -name 6
+
+point 1169.7661 -557.95087 station -name 7
+
+point 1438.6282 -580.30774 station -name 8
+
+point 1600.6974 -566.56506 station -name 9
+
+point 1708.5205 -587.1147 station -name 10
+
+point 1862.5084 -584.1863 station -name 11
+
+point 2022.3821 -575.1076 station -name 12
+
+point 2329.8914 -611.0813 station -name 13
+
+point 2432.1274 -570.06354 station -name 14
+
+point 2764.7239 -632.1752 station -name 15
+
+point 2973.9143 -538.6784 station -name 16
+
+point 3140.788 -524.4371 station -name 17
+
+point 3291.1318 -521.7702 station -name 18
+
+point 3433.483 -587.76044 station -name 19
+
+point 3589.7344 -568.3366 station -name 20
+
+point 3693.7795 -572.3053 station -name 21
+
+point 3740.9504 -563.8281 station -name 22
+
+point 3813.6904 -573.13745 station -name 23
+
+point 4054.2341 -571.23865 station -name 24
+
+point 4223.367 -640.6825 station -name 25
+
+point 4314.414 -689.4415 station -name 26
+
+point 4604.7617 -927.2429 station -name 27
+
+point 4714.2427 -1171.0037 station -name 28
+
+point 4939.0337 -1193.9418 station -name 29
+
+point 5224.144 -935.31714 station -name 30
+
+point 5147.785 -1284.2645 station -name 31
+
+point 5447.377 -1347.3787 station -name 32
+
+point 5624.684 -1378.0918 station -name 33
+
+point 5764.599 -1348.7145 station -name 34
+
+point 5955.2554 -1296.6475 station -name 35
+
+point 6130.961 -1354.338 station -name 36
+
+point 6350.505 -1578.4475 station -name 37
+
+point 6714.154 -1622.6506 station -name 38
+
+point 7087.7773 -1713.0723 station -name 39
+
+point 7575.994 -1723.1216 station -name 40
+
+point 7862.438 -1737.3772 station -name 41
+
+point 7974.383 -2196.1477 station -name 42
+
+point 8253.91 -2062.056 station -name 43
+
+point 8905.09 -2086.9155 station -name 44
+
+point 8305.661 -2330.4866 station -name 45
+
+point 8420.135 -2367.0903 station -name 46
+
+point 8596.019 -2377.986 station -name 47
+
+point 8790.908 -2359.3948 station -name 48
+
+point 8895.197 -2529.4973 station -name 49
+
+point 8992.089 -2549.961 station -name 50
+
+endscrap

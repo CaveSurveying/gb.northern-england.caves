@@ -1,0 +1,23 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -866.14 -236.22 1811.02 236.22
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "Little sunset.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap Little-sunset-ee -projection extended
+
+point 0.0 0.0 station -name 1
+
+point 88.10568 -21.352524 station -name 2
+
+point 256.9758 -16.15382 station -name 3
+
+point 456.60635 -20.818289 station -name 4
+
+point 625.69635 -15.948149 station -name 5
+
+point 752.82635 -4.283746 station -name 6
+
+point 977.93964 7.7202682 station -name 7
+
+endscrap

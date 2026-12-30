@@ -34,7 +34,7 @@
 *include Sunset/Sunset.svx 
 *include Surface/SurfaceMaster.svx
 *include FaultPot/FaultPot.svx
-;*include KnackerTrapper/KnackerTrapper.svx
+*include KnackerTrapper/KnackerTrapper.svx
 
 
 *Equate SurfaceMaster.Surface1.53 HighDouk.HighDouk1.1
@@ -52,6 +52,7 @@
 *Equate SurfaceMaster.Surface4.14 Roaring.Roaring1.19
 *equate GreatDouk.GreatDouk14.10 Southerscales.Southerscales6.3
 *Equate BlackShiver.BlackShiver5.59 SurfaceMaster.Surface3.1
+*equate SurfaceMaster.Surface2.53 KnackerTrapper.KT7.1
 
 *fix Sunset.Sunset1.SSP 74204 75932 378.87 ;Pin on bench to SW of prominent entrance rock
 *fix GreatDouk.greatdouk11.GDP 74666 77039 340.60 ;pin to left of track on approach to GD, 10m or so below stile

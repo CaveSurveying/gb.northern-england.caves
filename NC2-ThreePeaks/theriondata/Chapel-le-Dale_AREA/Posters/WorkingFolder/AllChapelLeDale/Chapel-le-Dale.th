@@ -1,15 +1,15 @@
 encoding  utf-8
 survey Chapel-le-Dale -title "Chapel-le-Dale"
 
-input Blackshiver/Blackshiver.th
-input GreatDouk/GreatDouk.th
-input Hardrawkin/Hardrawkin.th
-input HighDouk/HighDouk.th
-input Meregill/Meregill.th
-input Roaring/Roaring.th
-input Southerscales/Southerscales.th
-input Sunset/Sunset.th
-input Surface/Surface.th
+input ../../../Blackshiver/Blackshiver.th
+input ../../../GreatDouk/GreatDouk.th
+input ../../../Hardrawkin/Hardrawkin.th
+input ../../../HighDouk/HighDouk.th
+input ../../../Meregill/Meregill.th
+input ../../../Roaring/Roaring.th
+input ../../../Southerscales/Southerscales.th
+input ../../../Sunset/Sunset.th
+input ../../../Surface/Surface.th
 
 map plan -projection plan
   plan2@BlackShiver

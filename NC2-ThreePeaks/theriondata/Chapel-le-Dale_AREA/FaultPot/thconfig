@@ -1,0 +1,21 @@
+encoding  utf-8
+source FaultPot.th
+
+###Map selection, comment out plan or elevation as required###
+#select plan@Fault
+
+###Layout###
+input ../Layout.thconfig
+
+layout local
+copy common
+endlayout
+
+###PDF creation, comment out plan/elevation as required###
+# export model -fmt survex -o "Great Douk-h.3d"
+
+export map -proj plan -layout local -o "FaultPot.pdf"
+
+export map -proj plan -layout local -o "FaultPot.xvi"
+
+# export map -proj extended -layout local -o "Great Douk-ee.pdf"

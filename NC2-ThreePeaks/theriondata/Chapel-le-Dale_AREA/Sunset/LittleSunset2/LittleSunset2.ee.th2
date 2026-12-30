@@ -1,0 +1,97 @@
+encoding utf-8
+
+##XTHERION## xth_me_area_adjust -1653.54 -393.70 11968.50 551.18
+##XTHERION## xth_me_image_insert {0.0 1 1.0} {0.0 1} "LittleSunset2.ee.xvi" 0 {}
+##XTHERION## xth_me_area_zoom_to 25
+
+scrap LittleSunset2-ee -projection extended
+
+point 0.0 0.0 station -name 1
+
+point 117.54971 4.5515704 station -name 2
+
+point 278.37708 -3.395741 station -name 3
+
+point 489.4474 8.245059 station -name 4
+
+point 639.48 -0.5248852 station -name 5
+
+point 1075.9568 -48.519802 station -name 6
+
+point 1568.4777 -76.81984 station -name 7
+
+point 1875.0725 -96.37398 station -name 8
+
+point 1982.7152 -123.13241 station -name 9
+
+point 2126.6309 -179.01166 station -name 10
+
+point 2436.9604 -139.92033 station -name 11
+
+point 2907.2515 -88.95246 station -name 12
+
+point 3239.745 -46.88568 station -name 13
+
+point 3513.9258 -43.661026 station -name 14
+
+point 3765.1594 -13.440245 station -name 15
+
+point 4009.8364 -32.00768 station -name 16
+
+point 4292.7983 -27.865747 station -name 17
+
+point 4508.816 -16.831314 station -name 18
+
+point 4559.976 9.999447 station -name 19
+
+point 4757.6646 29.635937 station -name 20
+
+point 4887.5444 32.92813 station -name 21
+
+point 5024.039 38.641438 station -name 22
+
+point 5296.354 58.588608 station -name 23
+
+point 5559.5923 83.725586 station -name 24
+
+point 5682.641 80.27204 station -name 25
+
+point 5784.2754 93.91361 station -name 26
+
+point 6058.1177 96.84546 station -name 27
+
+point 6158.0845 95.68252 station -name 28
+
+point 6631.504 125.07142 station -name 29
+
+point 6816.547 109.51768 station -name 30
+
+point 7081.9526 110.230156 station -name 31
+
+point 7551.504 145.39444 station -name 32
+
+point 7757.664 130.92891 station -name 33
+
+point 8033.708 135.9226 station -name 34
+
+point 8268.631 146.1244 station -name 35
+
+point 8449.747 154.55797 station -name 36
+
+point 8898.385 188.15613 station -name 37
+
+point 9098.304 191.51706 station -name 38
+
+point 9272.69 179.07933 station -name 39
+
+point 9490.227 197.25227 station -name 40
+
+point 9829.404 244.22368 station -name 41
+
+point 10012.7 256.00812 station -name 42
+
+point 10219.537 248.25749 station -name 43
+
+point 10345.537 237.52058 station -name 44
+
+endscrap
